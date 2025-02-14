@@ -56,7 +56,11 @@ El punto de acceso inalámbrico permitirá la conexión de dispositivos como lap
 
 ### Servidor DHCP
 
-(Chat ayudame a llenar esto)
+El servidor DHCP asignará direcciones IP dinámicamente a los dispositivos conectados a la red. Su configuración incluye:
+
+* Dirección IP: 10.10.10.2 - Subnet mask 255.0.0.0
+* Rango de asignación: 10.10.10.10 - 10.10.10.100
+* Default Gateway: 10.10.10.1
 
 ### Configuración del Servidor
 
@@ -77,15 +81,15 @@ El servidor web simulado en Packet Tracer proporcionará acceso a la plataforma 
 
 Contenido web alojado: Página principal de Netflix simulada.
 
-Servidor DNS
+### Servidor DNS
 
 El servidor DNS traduce las direcciones URL en direcciones IP. Su configuración incluye:
 
 * Dirección IPv4: 20.20.20.2 - Subnet mask 255.0.0.0
 
-Entradas DNS:
+* Entradas DNS:
 
-* netflix.com → 20.20.20.1
+** netflix.com → 20.20.20.1
 
 
 Pruebas y Verificación
@@ -98,22 +102,19 @@ Prueba de acceso a la web: Se abrirá un navegador en un PC cliente y se ingresa
 
 Prueba de conexión WiFi: Se conectará un dispositivo inalámbrico al SSID configurado y se verificará su conectividad con la red.
 
-Reflexión sobre la Solución
+### Reflexión sobre la Solución
 
-Ventajas
+## Ventajas
 
-Simplicidad y facilidad de implementación: La red SOHO diseñada es sencilla y fácil de configurar.
+* Simplicidad y facilidad de implementación: La red SOHO diseñada es sencilla y fácil de configurar.
+* Conectividad tanto cableada como inalámbrica: Permite la conexión de diferentes tipos de dispositivos.
 
-Conectividad tanto cableada como inalámbrica: Permite la conexión de diferentes tipos de dispositivos.
 
-Seguridad: Se han implementado medidas básicas como el uso de WPA2 en la red WiFi y la segmentación mediante VLAN.
+## Desventajas
 
-Desventajas
+* Limitaciones en escalabilidad: Al ser una red SOHO, no está diseñada para manejar un gran número de dispositivos simultáneamente.
+* Dependencia del hardware: La falla del router o switch puede afectar toda la conectividad de la red.
 
-Limitaciones en escalabilidad: Al ser una red SOHO, no está diseñada para manejar un gran número de dispositivos simultáneamente.
-
-Dependencia del hardware: La falla del router o switch puede afectar toda la conectividad de la red.
-
-Conclusión
+### Conclusión
 
 Este laboratorio permitió diseñar, configurar y simular una red SOHO funcional para la clienta Anita Pérez, garantizando la conectividad tanto a nivel local como hacia servicios en Internet. La configuración de los dispositivos de red, así como la implementación de medidas de seguridad, han sido claves para garantizar un entorno estable y seguro. Se recomienda realizar pruebas adicionales y ajustes según las necesidades específicas de la clienta y su familia.
