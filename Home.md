@@ -62,14 +62,14 @@ El servidor DHCP asignará direcciones IP dinámicamente a los dispositivos cone
 * Rango de asignación: 10.10.10.10 - 10.10.10.100
 * Default Gateway: 10.10.10.1
 
-### Configuración del Servidor
+## Configuración del Servidor
 
 ### Router (Netflix)
 
 * Serial0/3/0: - direccion IPv4 40.40.40.2 - subnet mask 255.0.0.0
 * FastEthernet0/0: - direccion IPv4 20.20.20.0 - subnet mask 255.0.0.0
 
-## Servidor Web
+### Servidor Web
 
 El servidor web simulado en Packet Tracer proporcionará acceso a la plataforma de streaming. Su configuración incluye:
 
@@ -91,30 +91,52 @@ El servidor DNS traduce las direcciones URL en direcciones IP. Su configuración
 
 ** netflix.com → 20.20.20.1
 
+## Protocolos Utilizados
 
-Pruebas y Verificación
+En esta configuración de red, se emplean varios protocolos fundamentales para garantizar la conectividad y seguridad:
+
+* TCP/IP: Protocolo principal de comunicación en redes.
+
+* DHCP: Asignación dinámica de direcciones IP a dispositivos.
+
+* DNS: Traducción de nombres de dominio a direcciones IP.
+
+* HTTP: Protocolo de comunicación para el acceso al servidor web.
+
+* HTTPS: Para conexiones seguras al servidor web.
+
+* STP (Spanning Tree Protocol): Para evitar bucles en la red conmutada.
+
+## Pruebas y Verificación
 
 Para garantizar el correcto funcionamiento de la red, se realizarán las siguientes pruebas:
 
-Prueba de conectividad: Se utilizará el comando ping desde los dispositivos de la red hacia el servidor web y el router.
+* Prueba de conectividad: Se utilizará el comando ping desde los dispositivos de la red hacia el servidor web y el router.
 
-Prueba de acceso a la web: Se abrirá un navegador en un PC cliente y se ingresará la URL netflix.com para verificar la resolución DNS y el acceso al servidor.
+* Prueba de acceso a la web: Se abrirá un navegador en un PC cliente y se ingresará la URL netflix.com para verificar la resolución DNS y el acceso al servidor.
 
-Prueba de conexión WiFi: Se conectará un dispositivo inalámbrico al SSID configurado y se verificará su conectividad con la red.
+* Prueba de conexión WiFi: Se conectará un dispositivo inalámbrico al SSID configurado y se verificará su conectividad con la red.
 
-### Reflexión sobre la Solución
+## Reflexión sobre la Solución
 
-## Ventajas
+### Ventajas
 
 * Simplicidad y facilidad de implementación: La red SOHO diseñada es sencilla y fácil de configurar.
 * Conectividad tanto cableada como inalámbrica: Permite la conexión de diferentes tipos de dispositivos.
 
 
-## Desventajas
+### Desventajas
 
 * Limitaciones en escalabilidad: Al ser una red SOHO, no está diseñada para manejar un gran número de dispositivos simultáneamente.
 * Dependencia del hardware: La falla del router o switch puede afectar toda la conectividad de la red.
 
-### Conclusión
+## Conclusión
 
-Este laboratorio permitió diseñar, configurar y simular una red SOHO funcional para la clienta Anita Pérez, garantizando la conectividad tanto a nivel local como hacia servicios en Internet. La configuración de los dispositivos de red, así como la implementación de medidas de seguridad, han sido claves para garantizar un entorno estable y seguro. Se recomienda realizar pruebas adicionales y ajustes según las necesidades específicas de la clienta y su familia.
+Este laboratorio permitió diseñar, configurar y simular una red SOHO funcional para la clienta Anita Pérez, asegurando la interconexión de los dispositivos y el acceso a servicios en Internet. Además, permitió a los participantes familiarizarse con el uso de Cisco Packet Tracer y aplicar conceptos fundamentales de redes, como la configuración de dispositivos de gestión de red y la implementación de protocolos de comunicación.
+
+## Referencias
+
+* [Creación de una red sencilla con Packet Tracer, Cisco] Obtenido de
+(https://contenthub.netacad.com/legacy/I2IoT/2.0/es/course/files/1.1.2.5%20Packet%20Tracer%20-%20Create%20a%20Simple%20%20Network%20Using%20Packet%20Tracer.pdf)
+* [¿Qué es una LAN?, Cloudflare] Obtenido de
+(https://www.cloudflare.com/es-es/learning/network-layer/what-is-a-lan/)
